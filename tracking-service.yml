@@ -1,0 +1,3 @@
+smartcourier:
+  messaging:
+    exchange: smartcourier.exchange

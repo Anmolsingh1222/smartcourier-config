@@ -1,0 +1,4 @@
+smartcourier:
+  jwt:
+    access-token-minutes: 480
+    refresh-token-minutes: 10080
